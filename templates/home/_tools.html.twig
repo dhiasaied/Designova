@@ -1,0 +1,65 @@
+{% import 'partials/icons.html.twig' as ui %}
+<section class="tools" id="tools" aria-labelledby="tools-title">
+    <h2 class="title" id="tools-title">Four tools do most of the work</h2>
+    <nav class="tabs" aria-label="Tools" data-tabs>
+        <span class="tabs__thumb" data-tabs-thumb></span>
+        <a href="#tool-layers" data-tab="layers">{{ ui.icon('layers') }}<span>Layers</span></a>
+        <a href="#tool-colour" data-tab="colour">{{ ui.icon('palette') }}<span>Colour</span></a>
+        <a href="#tool-type" data-tab="type">{{ ui.icon('text') }}<span>Type</span></a>
+        <a href="#tool-formats" data-tab="formats">{{ ui.icon('frame') }}<span>Formats</span></a>
+    </nav>
+
+    <div class="bento">
+        <article class="card card--layers" id="tool-layers" data-tool="layers">
+            <div class="card__view" data-view="layers"></div>
+            <div class="card__text">
+                <h3>Pull a design apart, layer by layer</h3>
+                <label class="slider">
+                    <span>Spread</span>
+                    <input type="range" min="0" max="100" value="70" data-layers-spread>
+                </label>
+            </div>
+            <p class="card__label" data-layers-label hidden></p>
+            <div class="mask"></div>
+        </article>
+
+        <article class="card card--colour" id="tool-colour" data-tool="colour">
+            <div class="card__view" data-view="colour"></div>
+            <div class="card__text">
+                <h3>Change five colours, change everything</h3>
+                <div class="chips" role="group" aria-label="Palette" data-palettes></div>
+            </div>
+            <div class="mask"></div>
+        </article>
+
+        <article class="card card--type" id="tool-type" data-tool="type">
+            <div class="card__view" data-view="type"></div>
+            <div class="card__text">
+                <h3>Type that has some weight</h3>
+                <label class="field">
+                    <span class="visually-hidden">Your word</span>
+                    <input type="text" maxlength="8" value="Yes!" autocomplete="off" spellcheck="false" data-type-input>
+                </label>
+                <div class="fonts" role="group" aria-label="Font" data-type-fonts>
+                    {% for key in ['londrina', 'unbounded', 'fraunces-italic', 'alfa'] %}
+                        <button type="button" class="font font--{{ key }}" data-font="{{ key }}" aria-pressed="{{ loop.first ? 'true' : 'false' }}" aria-label="{{ catalogue.fonts[key].label }}">Aa</button>
+                    {% endfor %}
+                </div>
+            </div>
+            <div class="mask"></div>
+        </article>
+
+        <article class="card card--formats" id="tool-formats" data-tool="formats">
+            <div class="card__view" data-view="formats"></div>
+            <div class="card__text">
+                <h3>Resize once, post it everywhere</h3>
+                <div class="segments" role="group" aria-label="Format" data-formats>
+                    {% for key, format in catalogue.formats %}
+                        <button type="button" data-format="{{ key }}" aria-pressed="{{ key == 'square' ? 'true' : 'false' }}">{{ format.label }}</button>
+                    {% endfor %}
+                </div>
+            </div>
+            <div class="mask"></div>
+        </article>
+    </div>
+</section>

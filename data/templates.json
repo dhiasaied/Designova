@@ -1,0 +1,134 @@
+[
+{"slug":"loud-colour","name":"Loud Colour","kind":"Event","document":{"format":"poster","palette":["#fff3d6","#1d2a5b","#ff5a36","#ffc22e","#1fa67a"],"elements":[
+{"type":"shape","shape":"rect","x":0,"y":0,"w":600,"h":400,"fill":2},
+{"type":"shape","shape":"circle","x":100,"y":0,"w":400,"h":400,"fill":3},
+{"type":"shape","shape":"quarter","x":600,"y":0,"w":400,"h":400,"fill":1},
+{"type":"shape","shape":"checker","x":1000,"y":0,"w":200,"h":400,"fill":4},
+{"type":"shape","shape":"arch","x":0,"y":400,"w":400,"h":400,"fill":4},
+{"type":"shape","shape":"rect","x":400,"y":400,"w":400,"h":400,"fill":3},
+{"type":"shape","shape":"flower","x":430,"y":430,"w":340,"h":340,"fill":2},
+{"type":"shape","shape":"stripes","x":800,"y":400,"w":400,"h":400,"fill":1},
+{"type":"text","text":"Loud\nColour","x":70,"y":850,"w":1080,"fill":1,"font":"unbounded","size":205,"weight":800,"line":1.0,"track":-0.04},
+{"type":"text","text":"Prints that refuse to whisper","x":76,"y":1300,"w":620,"fill":2,"font":"onest","size":56,"weight":600,"line":1.1},
+{"type":"text","text":"12 to 28 March\nThe Old Print Hall","x":76,"y":1465,"w":620,"fill":1,"font":"onest","size":36,"weight":500,"line":1.25},
+{"type":"shape","shape":"burst","x":860,"y":1290,"w":270,"h":270,"fill":3,"rotation":10},
+{"type":"text","text":"Free\nentry","x":860,"y":1366,"w":270,"fill":1,"font":"unbounded","size":46,"weight":700,"align":"center","line":1.1,"rotation":-10}]}},
+
+{"slug":"night-market","name":"Night Market","kind":"Event","document":{"format":"poster","palette":["#1b1464","#f7f2ff","#ff4fa0","#ffd23f","#23c4d8"],"elements":[
+{"type":"shape","shape":"circle","x":690,"y":120,"w":400,"h":400,"fill":3},
+{"type":"shape","shape":"cloud","x":520,"y":330,"w":420,"h":210,"fill":1},
+{"type":"shape","shape":"star","x":130,"y":130,"w":90,"h":90,"fill":1},
+{"type":"shape","shape":"star","x":370,"y":250,"w":56,"h":56,"fill":2},
+{"type":"shape","shape":"star","x":190,"y":420,"w":44,"h":44,"fill":4},
+{"type":"text","text":"Night\nMarket","x":80,"y":600,"w":1060,"fill":1,"font":"alfa","size":270,"line":0.95},
+{"type":"shape","shape":"rect","x":0,"y":1230,"w":1200,"h":370,"fill":2,"bleed":true},
+{"type":"shape","shape":"wave","x":0,"y":1160,"w":1200,"h":120,"fill":2,"bleed":true},
+{"type":"text","text":"Dumplings, vinyl, plants and one very good lemonade","x":84,"y":1320,"w":620,"fill":0,"font":"onest","size":50,"weight":600,"line":1.15},
+{"type":"shape","shape":"round","x":800,"y":1310,"w":316,"h":196,"fill":3},
+{"type":"text","text":"Fridays\n6 till late","x":800,"y":1348,"w":316,"fill":0,"font":"alfa","size":50,"align":"center","line":1.2}]}},
+
+{"slug":"slow-sunday","name":"Slow Sunday","kind":"Social","document":{"format":"square","palette":["#ffe9c9","#4a1f12","#ff7a3d","#ffc83d","#ffffff"],"elements":[
+{"type":"shape","shape":"blob","x":420,"y":430,"w":840,"h":800,"fill":4},
+{"type":"shape","shape":"circle","x":660,"y":640,"w":370,"h":370,"fill":3},
+{"type":"shape","shape":"circle","x":740,"y":705,"w":90,"h":60,"fill":4,"opacity":0.75,"rotation":-24},
+{"type":"text","text":"Slow\nSunday","x":80,"y":80,"w":1000,"fill":2,"font":"londrina","size":290,"line":0.86},
+{"type":"text","text":"Eggs any way you like them, until the eggs run out.","x":84,"y":780,"w":350,"fill":1,"font":"onest","size":44,"weight":600,"line":1.2},
+{"type":"text","text":"From 9","x":84,"y":1050,"w":400,"fill":1,"font":"londrina","size":96}]}},
+
+{"slug":"run-club","name":"Run Club","kind":"Social","document":{"format":"story","palette":["#ff4b2b","#fff6ea","#1a1a1a","#ffd23f","#ff8a6b"],"elements":[
+{"type":"shape","shape":"ring","x":-330,"y":840,"w":1740,"h":1740,"fill":4},
+{"type":"shape","shape":"ring","x":-90,"y":1080,"w":1260,"h":1260,"fill":4},
+{"type":"text","text":"RUN","x":60,"y":120,"w":1000,"fill":1,"font":"anton","size":560,"line":1.0},
+{"type":"text","text":"CLUB","x":60,"y":670,"w":1000,"fill":2,"font":"anton","size":500,"line":1.0},
+{"type":"shape","shape":"pill","x":70,"y":1270,"w":560,"h":130,"fill":3},
+{"type":"text","text":"All paces welcome","x":70,"y":1307,"w":560,"fill":2,"font":"onest","size":50,"weight":700,"align":"center"},
+{"type":"text","text":"Tuesday, 18:30\nMeet by the fountain.\nCoffee afterwards.","x":74,"y":1500,"w":800,"fill":1,"font":"onest","size":60,"weight":600,"line":1.25}]}},
+
+{"slug":"small-idea","name":"Small Idea, Big Wall","kind":"Presentation","document":{"format":"slide","palette":["#e4f2dc","#113b2e","#2f9e5b","#ff8a5c","#f6cf4a"],"elements":[
+{"type":"shape","shape":"half","x":860,"y":350,"w":740,"h":550,"fill":2},
+{"type":"shape","shape":"circle","x":1150,"y":120,"w":260,"h":260,"fill":3},
+{"type":"shape","shape":"leaf","x":930,"y":470,"w":200,"h":330,"fill":4,"rotation":-18},
+{"type":"shape","shape":"leaf","x":1180,"y":430,"w":220,"h":380,"fill":1,"rotation":8},
+{"type":"text","text":"Small idea,\nbig wall","x":90,"y":150,"w":900,"fill":1,"font":"fraunces","size":160,"weight":600,"line":0.98,"track":-0.03},
+{"type":"text","text":"A proposal for the garden mural on Mill Street","x":96,"y":520,"w":560,"fill":2,"font":"onest","size":42,"weight":600,"line":1.2},
+{"type":"text","text":"Spring review","x":96,"y":770,"w":400,"fill":1,"font":"onest","size":28,"weight":600}]}},
+
+{"slug":"basement-jazz","name":"Basement Jazz","kind":"Event","document":{"format":"poster","palette":["#0f3d3a","#f8e7c9","#e8472b","#f2a93b","#1c5c56"],"elements":[
+{"type":"shape","shape":"circle","x":-120,"y":560,"w":1440,"h":1440,"fill":4},
+{"type":"shape","shape":"circle","x":60,"y":740,"w":1080,"h":1080,"fill":0},
+{"type":"shape","shape":"circle","x":240,"y":920,"w":720,"h":720,"fill":4},
+{"type":"shape","shape":"circle","x":390,"y":1070,"w":420,"h":420,"fill":2},
+{"type":"shape","shape":"circle","x":560,"y":1240,"w":80,"h":80,"fill":0},
+{"type":"text","text":"Basement","x":70,"y":70,"w":1060,"fill":1,"font":"fraunces-italic","size":235,"weight":500,"line":1.0,"track":-0.04},
+{"type":"text","text":"JAZZ","x":70,"y":290,"w":1080,"fill":3,"font":"anton","size":420,"line":1.0,"track":0.02},
+{"type":"text","text":"Quartet, two sets,\nno requests","x":76,"y":1430,"w":560,"fill":1,"font":"onest","size":42,"weight":600,"line":1.2},
+{"type":"text","text":"Thu 21:00","x":724,"y":1470,"w":400,"fill":1,"font":"fraunces-italic","size":70,"weight":500,"align":"right"}]}},
+
+{"slug":"three-scoops","name":"Three Scoops","kind":"Social","document":{"format":"square","palette":["#ffd9e6","#5a1244","#ff3d7f","#ff9f45","#7a5cff"],"elements":[
+{"type":"shape","shape":"triangle","x":690,"y":700,"w":340,"h":520,"fill":3,"rotation":180},
+{"type":"shape","shape":"circle","x":610,"y":430,"w":310,"h":310,"fill":4},
+{"type":"shape","shape":"circle","x":800,"y":430,"w":310,"h":310,"fill":1},
+{"type":"shape","shape":"circle","x":705,"y":230,"w":320,"h":320,"fill":2},
+{"type":"shape","shape":"circle","x":825,"y":150,"w":90,"h":90,"fill":1},
+{"type":"text","text":"Three\nscoops","x":70,"y":80,"w":800,"fill":2,"font":"unbounded","size":130,"weight":800,"line":1.0,"track":-0.05},
+{"type":"text","text":"Plum, violet and strawberry, for one week only","x":78,"y":850,"w":470,"fill":1,"font":"onest","size":50,"weight":600,"line":1.18},
+{"type":"shape","shape":"squiggle","x":78,"y":760,"w":300,"h":50,"fill":4}]}},
+
+{"slug":"winter-fair","name":"Winter Fair","kind":"Seasonal","document":{"format":"poster","palette":["#c9e8f2","#12324f","#d93a3a","#ffffff","#1f7a5c"],"elements":[
+{"type":"shape","shape":"circle","x":780,"y":130,"w":260,"h":260,"fill":3},
+{"type":"shape","shape":"triangle","x":60,"y":780,"w":420,"h":560,"fill":4},
+{"type":"shape","shape":"triangle","x":110,"y":640,"w":320,"h":420,"fill":4},
+{"type":"shape","shape":"triangle","x":760,"y":840,"w":380,"h":500,"fill":1},
+{"type":"shape","shape":"triangle","x":810,"y":700,"w":280,"h":380,"fill":1},
+{"type":"shape","shape":"star","x":222,"y":560,"w":96,"h":96,"fill":2},
+{"type":"shape","shape":"circle","x":440,"y":880,"w":340,"h":340,"fill":3},
+{"type":"shape","shape":"wave","x":0,"y":1120,"w":1200,"h":160,"fill":3,"bleed":true},
+{"type":"shape","shape":"rect","x":0,"y":1260,"w":1200,"h":340,"fill":3,"bleed":true},
+{"type":"shape","shape":"dots","x":500,"y":420,"w":260,"h":260,"fill":3},
+{"type":"text","text":"Winter\nFair","x":76,"y":80,"w":900,"fill":1,"font":"londrina","size":280,"line":0.88},
+{"type":"text","text":"Lights, skates and\nhot chocolate","x":84,"y":1330,"w":640,"fill":1,"font":"onest","size":58,"weight":600,"line":1.15},
+{"type":"text","text":"19–24\nDec","x":780,"y":1310,"w":340,"fill":2,"font":"londrina","size":130,"align":"right","line":0.9}]}},
+
+{"slug":"open-studio","name":"Open Studio","kind":"Social","document":{"format":"story","palette":["#7a3cff","#ffffff","#ffcf33","#ff5f9e","#2a0f6b"],"elements":[
+{"type":"shape","shape":"arch","x":190,"y":860,"w":700,"h":1060,"fill":4},
+{"type":"shape","shape":"arch","x":270,"y":950,"w":540,"h":970,"fill":2},
+{"type":"shape","shape":"arch","x":350,"y":1040,"w":380,"h":880,"fill":3},
+{"type":"shape","shape":"circle","x":650,"y":1470,"w":46,"h":46,"fill":1},
+{"type":"text","text":"Open\nstudio","x":70,"y":180,"w":960,"fill":1,"font":"unbounded","size":205,"weight":700,"line":1.0,"track":-0.05,"align":"center"},
+{"type":"text","text":"The door is open. So is the biscuit tin.","x":190,"y":640,"w":700,"fill":2,"font":"onest","size":54,"weight":600,"line":1.18,"align":"center"}]}},
+
+{"slug":"thank-you","name":"Thank You","kind":"Card","document":{"format":"square","palette":["#fbeee0","#7b1e3a","#f2668b","#f5b841","#3f8f6b"],"elements":[
+{"type":"shape","shape":"flower","x":-90,"y":-90,"w":430,"h":430,"fill":2},
+{"type":"shape","shape":"circle","x":75,"y":75,"w":100,"h":100,"fill":3},
+{"type":"shape","shape":"flower","x":850,"y":820,"w":460,"h":460,"fill":2,"rotation":20},
+{"type":"shape","shape":"circle","x":1030,"y":1000,"w":100,"h":100,"fill":3},
+{"type":"shape","shape":"leaf","x":300,"y":60,"w":130,"h":250,"fill":4,"rotation":70},
+{"type":"shape","shape":"leaf","x":770,"y":890,"w":130,"h":250,"fill":4,"rotation":60},
+{"type":"shape","shape":"flower","x":900,"y":40,"w":200,"h":200,"fill":3},
+{"type":"shape","shape":"circle","x":975,"y":115,"w":50,"h":50,"fill":1},
+{"type":"text","text":"Thank you","x":100,"y":440,"w":1000,"fill":1,"font":"fraunces-italic","size":215,"weight":500,"align":"center","track":-0.03},
+{"type":"text","text":"for being exactly who you are","x":200,"y":710,"w":800,"fill":4,"font":"onest","size":46,"weight":600,"align":"center"}]}},
+
+{"slug":"lost-cat","name":"Lost Cat","kind":"Notice","document":{"format":"poster","palette":["#f3efe6","#1c1c1c","#ff7a1a","#ffd23f","#c9c2b2"],"elements":[
+{"type":"text","text":"LOST CAT","x":60,"y":50,"w":1100,"fill":1,"font":"anton","size":300,"line":1.0,"align":"center"},
+{"type":"shape","shape":"rect","x":150,"y":440,"w":900,"h":640,"fill":3},
+{"type":"shape","shape":"triangle","x":330,"y":500,"w":200,"h":240,"fill":2,"rotation":-14},
+{"type":"shape","shape":"triangle","x":670,"y":500,"w":200,"h":240,"fill":2,"rotation":14},
+{"type":"shape","shape":"circle","x":330,"y":590,"w":540,"h":490,"fill":2},
+{"type":"shape","shape":"circle","x":450,"y":770,"w":70,"h":90,"fill":1},
+{"type":"shape","shape":"circle","x":680,"y":770,"w":70,"h":90,"fill":1},
+{"type":"shape","shape":"heart","x":570,"y":880,"w":60,"h":54,"fill":1},
+{"type":"text","text":"Answers to “Biscuit”. Also to the sound of any biscuit.","x":150,"y":1130,"w":900,"fill":1,"font":"mono","size":50,"line":1.3,"align":"center"},
+{"type":"shape","shape":"rect","x":150,"y":1370,"w":900,"h":130,"fill":1},
+{"type":"text","text":"Reward: endless gratitude","x":150,"y":1405,"w":900,"fill":3,"font":"mono","size":48,"align":"center"}]}},
+
+{"slug":"harbour-plan","name":"Harbour Plan","kind":"Presentation","document":{"format":"slide","palette":["#0c2f4a","#dff1f7","#0d86c9","#ff6b4a","#ffd166"],"elements":[
+{"type":"shape","shape":"circle","x":1080,"y":110,"w":330,"h":330,"fill":4},
+{"type":"shape","shape":"wave","x":0,"y":540,"w":1600,"h":150,"fill":2,"bleed":true},
+{"type":"shape","shape":"rect","x":0,"y":680,"w":1600,"h":220,"fill":2,"bleed":true},
+{"type":"shape","shape":"triangle","x":1130,"y":330,"w":230,"h":300,"fill":1},
+{"type":"shape","shape":"half","x":1080,"y":640,"w":360,"h":110,"fill":3,"rotation":180},
+{"type":"text","text":"Where the\nharbour goes next","x":90,"y":110,"w":1000,"fill":1,"font":"onest","size":110,"weight":700,"line":1.02,"track":-0.04},
+{"type":"text","text":"Four stops, one shoreline","x":94,"y":390,"w":700,"fill":4,"font":"onest","size":46,"weight":500},
+{"type":"text","text":"Town meeting","x":94,"y":770,"w":600,"fill":1,"font":"onest","size":34,"weight":600}]}}
+]

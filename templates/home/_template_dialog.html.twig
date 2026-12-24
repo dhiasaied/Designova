@@ -1,0 +1,13 @@
+{% import 'partials/icons.html.twig' as ui %}
+<dialog class="sheet" aria-labelledby="sheet-title" data-sheet>
+    <button class="round sheet__close" type="button" data-sheet-close>{{ ui.icon('close') }}<span class="visually-hidden">Close</span></button>
+    <div class="sheet__art"><canvas data-sheet-art role="img"></canvas></div>
+    <div class="sheet__body">
+        <h2 id="sheet-title" data-sheet-name></h2>
+        <p data-sheet-format></p>
+        <h3>Try it in other colours</h3>
+        <div class="chips" role="group" aria-label="Palette" data-sheet-palettes></div>
+        <a class="button button--violet" href="{{ path('studio') }}" data-sheet-open>Edit this design</a>
+        <button class="button button--line" type="button" data-sheet-surfaces>See it on objects</button>
+    </div>
+</dialog>

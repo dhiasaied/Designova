@@ -1,0 +1,27 @@
+{
+  "formats": {
+    "poster": { "label": "Poster", "width": 1200, "height": 1600 },
+    "square": { "label": "Square", "width": 1200, "height": 1200 },
+    "story": { "label": "Story", "width": 1080, "height": 1920 },
+    "slide": { "label": "Slide", "width": 1600, "height": 900 }
+  },
+  "fonts": {
+    "onest": { "label": "Onest", "family": "Onest", "variable": true },
+    "unbounded": { "label": "Unbounded", "family": "Unbounded", "variable": true },
+    "fraunces": { "label": "Fraunces", "family": "Fraunces", "variable": true },
+    "fraunces-italic": { "label": "Fraunces Italic", "family": "Fraunces", "variable": true, "italic": true },
+    "anton": { "label": "Anton", "family": "Anton" },
+    "alfa": { "label": "Alfa Slab", "family": "Alfa Slab One" },
+    "londrina": { "label": "Londrina", "family": "Londrina Solid" },
+    "mono": { "label": "Space Mono", "family": "Space Mono" }
+  },
+  "shapes": ["rect", "round", "pill", "circle", "ring", "half", "quarter", "arch", "triangle", "star", "burst", "flower", "heart", "blob", "leaf", "drop", "cloud", "arrow", "plus", "wave", "stripes", "dots", "checker", "squiggle"],
+  "palettes": [
+    { "name": "Citrus press", "colours": ["#fff3d6", "#1d2a5b", "#ff5a36", "#ffc22e", "#1fa67a"] },
+    { "name": "Night bus", "colours": ["#1b1464", "#f7f2ff", "#ff4fa0", "#ffd23f", "#23c4d8"] },
+    { "name": "Greenhouse", "colours": ["#e4f2dc", "#113b2e", "#2f9e5b", "#ff8a5c", "#f6cf4a"] },
+    { "name": "Sherbet", "colours": ["#ffd9e6", "#5a1244", "#ff3d7f", "#ff9f45", "#7a5cff"] },
+    { "name": "Harbour", "colours": ["#dff1f7", "#0c2f4a", "#0d86c9", "#ff6b4a", "#ffd166"] },
+    { "name": "Plain ink", "colours": ["#f6f5f3", "#151515", "#6a6a6a", "#d8d5cf", "#f03a2e"] }
+  ]
+}

@@ -1,0 +1,92 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/icons.html.twig' as ui %}
+
+{% block title %}{{ design.name }} · Designova studio{% endblock %}
+{% block stylesheets %}<link rel="stylesheet" href="{{ asset('styles/studio.css') }}">{% endblock %}
+{% block javascripts %}{{ importmap('studio', {nonce: csp_nonce()}) }}{% endblock %}
+{% block body_class %}studio{% endblock %}
+
+{% block body %}
+    <header class="bar">
+        {{ include('partials/_logo.html.twig') }}
+        <label class="bar__name"><span class="visually-hidden">Design name</span><input type="text" maxlength="80" value="{{ design.name }}" data-name></label>
+        <div class="bar__group">
+            <button class="tool" type="button" data-action="undo" title="Undo (Ctrl+Z)">{{ ui.icon('undo') }}<span class="visually-hidden">Undo</span></button>
+            <button class="tool" type="button" data-action="redo" title="Redo (Ctrl+Shift+Z)">{{ ui.icon('redo') }}<span class="visually-hidden">Redo</span></button>
+        </div>
+        <span class="bar__status" role="status" data-status></span>
+        <div class="bar__group bar__group--end">
+            <button class="tool" type="button" data-action="share" title="Copy a link to this design">{{ ui.icon('link') }}<span class="visually-hidden">Copy link</span></button>
+            <button class="button button--glass" type="button" data-action="save">Save</button>
+            <button class="button button--white" type="button" data-action="export">{{ ui.icon('download') }}<span><span class="visually-hidden">Download </span>PNG</span></button>
+        </div>
+    </header>
+
+    <div class="desk">
+        <nav class="rail" aria-label="Studio panels" data-rail>
+            {% for key, item in {templates: ['grid', 'Templates'], text: ['text', 'Text'], shapes: ['shapes', 'Shapes'], colours: ['palette', 'Colours'], layers: ['layers', 'Layers'], mine: ['folder', 'Saved']} %}
+                <button type="button" data-panel-tab="{{ key }}" aria-pressed="{{ loop.first ? 'true' : 'false' }}">{{ ui.icon(item[0]) }}<span>{{ item[1] }}</span></button>
+            {% endfor %}
+            <button type="button" class="rail__preview" data-preview-toggle aria-pressed="false">{{ ui.icon('cube') }}<span>3D</span></button>
+        </nav>
+
+        <aside class="panel" aria-label="Panel" data-panel>
+            <section data-panel-body="templates"><h2>Templates</h2><div class="thumbs" data-templates></div></section>
+            <section data-panel-body="text" hidden>
+                <h2>Text</h2>
+                <button class="add add--headline" type="button" data-add-text="headline">Add a headline</button>
+                <button class="add add--sub" type="button" data-add-text="subhead">Add a subheading</button>
+                <button class="add" type="button" data-add-text="body">Add some body text</button>
+                <h3>Fonts</h3>
+                <div class="fontlist" data-fonts></div>
+            </section>
+            <section data-panel-body="shapes" hidden><h2>Shapes</h2><div class="shapes" data-shapes></div></section>
+            <section data-panel-body="colours" hidden>
+                <h2>Colours</h2>
+                <p class="hint">Every element uses one of these five. Change one here and it changes everywhere.</p>
+                <div class="wells" data-wells></div>
+                <h3>Palettes</h3>
+                <div class="chips" data-studio-palettes></div>
+            </section>
+            <section data-panel-body="layers" hidden><h2>Layers</h2><ol class="layers" data-layers></ol></section>
+            <section data-panel-body="mine" hidden><h2>Saved designs</h2><p class="hint">Saved designs belong to this browser. Anyone with the link can open a copy.</p><div class="thumbs" data-mine></div></section>
+        </aside>
+
+        <main class="workspace" data-workspace>
+            <h1 class="visually-hidden">Design editor</h1>
+            <div class="options" data-options aria-label="Options"></div>
+            <div class="artboard-area" data-area>
+                <div class="artboard" data-artboard tabindex="0" role="application" aria-label="Artboard. Use Tab to step through elements, arrow keys to move, Delete to remove.">
+                    <canvas data-canvas></canvas>
+                    <div class="guide guide--x" data-guide-x hidden></div>
+                    <div class="guide guide--y" data-guide-y hidden></div>
+                    <div class="selection" data-selection hidden>
+                        {% for corner in ['nw', 'ne', 'se', 'sw'] %}<span class="handle handle--{{ corner }}" data-handle="{{ corner }}"></span>{% endfor %}
+                        <span class="handle handle--e" data-handle="e"></span>
+                        <span class="handle handle--rotate" data-handle="rotate"></span>
+                    </div>
+                    <textarea class="writer" data-writer aria-label="Edit text" spellcheck="false" hidden></textarea>
+                </div>
+            </div>
+            <div class="formats" role="group" aria-label="Format" data-format-buttons>
+                {% for key, format in catalogue.formats %}<button type="button" data-format="{{ key }}">{{ format.label }}</button>{% endfor %}
+            </div>
+        </main>
+
+        <aside class="preview" aria-label="3D preview" data-preview>
+            <div class="preview__view" data-view="preview"></div>
+            <div class="stage stage--panel" aria-hidden="true"><canvas class="stage__canvas" data-stage></canvas></div>
+            <div class="preview__picker" role="group" aria-label="Object" data-objects>
+                {% for key, label in {poster: 'Poster', laptop: 'Laptop', phone: 'Phone', mug: 'Mug'} %}
+                    <button type="button" data-object="{{ key }}" aria-pressed="{{ loop.first ? 'true' : 'false' }}">{{ label }}</button>
+                {% endfor %}
+            </div>
+        </aside>
+    </div>
+
+    <template data-icons>
+        {% for name in ['trash', 'copy', 'up', 'down', 'alignleft', 'aligncenter', 'alignright'] %}<span data-icon="{{ name }}">{{ ui.icon(name) }}</span>{% endfor %}
+    </template>
+    <script type="application/json" id="catalogue">{{ catalogue|json_block }}</script>
+    <script type="application/json" id="design">{{ design|json_block }}</script>
+{% endblock %}

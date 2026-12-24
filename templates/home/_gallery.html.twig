@@ -1,0 +1,26 @@
+{% import 'partials/icons.html.twig' as ui %}
+<section class="gallery" id="templates" aria-labelledby="gallery-title">
+    <h2 class="title" id="gallery-title">Begin with something<br>worth changing</h2>
+    <div class="gallery__actions">
+        <div class="segments segments--light" role="group" aria-label="Kind of template" data-kinds>
+            <button type="button" data-kind="" aria-pressed="true">All</button>
+            {% set kinds = [] %}
+            {% for template in catalogue.templates %}{% if template.kind not in kinds %}{% set kinds = kinds|merge([template.kind]) %}{% endif %}{% endfor %}
+            {% for kind in kinds %}<button type="button" data-kind="{{ kind }}" aria-pressed="false">{{ kind }}</button>{% endfor %}
+        </div>
+    </div>
+    <div class="gallery__wall">
+        <div class="gallery__view" data-view="gallery"></div>
+        <button class="round round--left" type="button" data-gallery-move="1">{{ ui.icon('left') }}<span class="visually-hidden">Move templates right</span></button>
+        <button class="round round--right" type="button" data-gallery-move="-1">{{ ui.icon('right') }}<span class="visually-hidden">Move templates left</span></button>
+    </div>
+    {# The 3D wall cannot be reached with a keyboard, so the same templates are also a plain list. #}
+    <details class="gallery__list">
+        <summary>See the templates as a list</summary>
+        <ul>
+            {% for template in catalogue.templates %}
+                <li><a href="{{ path('studio', {template: template.slug}) }}" data-template="{{ template.slug }}">{{ template.name }}</a> <span>{{ catalogue.formats[template.document.format].label }}</span></li>
+            {% endfor %}
+        </ul>
+    </details>
+</section>

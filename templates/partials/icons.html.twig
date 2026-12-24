@@ -1,0 +1,29 @@
+{% macro icon(name) %}
+{%- set paths = {
+    undo: 'M8 5 3.5 9.5 8 14M4 9.5h10a5.5 5.5 0 0 1 0 11h-3',
+    redo: 'm16 5 4.5 4.5L16 14M20 9.5H10a5.5 5.5 0 0 0 0 11h3',
+    download: 'M12 3v12m-5-5 5 5 5-5M4 20h16',
+    trash: 'M4 7h16M9 7V4h6v3m-9 0 1 13h10l1-13',
+    copy: 'M9 9h11v11H9zM5 15H4V4h11v1',
+    up: 'm6 14 6-6 6 6',
+    down: 'm6 10 6 6 6-6',
+    left: 'm14 6-6 6 6 6',
+    right: 'm10 6 6 6-6 6',
+    text: 'M5 7V5h14v2M12 5v14m-3 0h6',
+    shapes: 'M4 13h7v7H4zM17 13a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7M12 3l4 7H8z',
+    palette: 'M12 3a9 9 0 1 0 0 18c1.6 0 2-1 1.6-2.2-.5-1.5.4-2.8 2-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10M8 10h.01M12 7.5h.01M16 10h.01',
+    layers: 'm12 4 9 5-9 5-9-5zM3 14l9 5 9-5',
+    grid: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
+    folder: 'M3 6h6l2 2h10v11H3z',
+    cube: 'm12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9',
+    link: 'M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7l1-1',
+    menu: 'M4 8h16M4 16h16',
+    close: 'm6 6 12 12M18 6 6 18',
+    plus: 'M12 5v14M5 12h14',
+    alignleft: 'M4 6h16M4 12h10M4 18h13',
+    aligncenter: 'M4 6h16M7 12h10M5 18h14',
+    alignright: 'M4 6h16M10 12h10M7 18h13',
+    frame: 'M7 3v18M17 3v18M3 7h18M3 17h18',
+} -%}
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ paths[name] }}"/></svg>
+{%- endmacro %}

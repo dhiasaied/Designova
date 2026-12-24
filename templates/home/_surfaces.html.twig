@@ -1,0 +1,31 @@
+<section class="surfaces" id="surfaces" aria-labelledby="surfaces-title" data-surfaces>
+    <div class="surfaces__sticky">
+        <div class="surfaces__stage">
+            <div class="surfaces__wall surfaces__wall--on" data-wall="0"></div>
+            {% for i in 1..4 %}<div class="surfaces__wall" data-wall="{{ i }}"></div>{% endfor %}
+            <div class="surfaces__view" data-view="surfaces"></div>
+        </div>
+    </div>
+    {# A second sticky layer, because the controls have to sit above the shared canvas. #}
+    <div class="surfaces__sticky surfaces__sticky--over">
+        <div class="surfaces__stage">
+            <div class="surfaces__captions">
+                <div class="caption caption--main" data-caption="0">
+                    <h2 id="surfaces-title">One design. Every surface.</h2>
+                    <p>Choose a design below. The poster, laptop, phone and mug all update with it.</p>
+                </div>
+                <div class="caption" data-caption="1"><h3>On the wall</h3><p>The poster format, framed at 3 by 4.</p></div>
+                <div class="caption" data-caption="2"><h3>On the big screen</h3><p>The same elements, spread out for a 16 by 9 slide.</p></div>
+                <div class="caption" data-caption="3"><h3>In a pocket</h3><p>Stacked tall for a story, with nothing stretched.</p></div>
+                <div class="caption" data-caption="4"><h3>At breakfast</h3><p>A square version, wrapped around the glaze.</p></div>
+            </div>
+            <div class="surfaces__picker" role="group" aria-label="Design shown on the objects" data-surface-picker></div>
+            <div class="surfaces__stops" role="group" aria-label="Camera stop" data-stops>
+                {% for label in ['All', 'Poster', 'Laptop', 'Phone', 'Mug'] %}
+                    <button type="button" data-stop="{{ loop.index0 }}" aria-pressed="{{ loop.first ? 'true' : 'false' }}">{{ label }}</button>
+                {% endfor %}
+            </div>
+            <div class="mask mask--stage"></div>
+        </div>
+    </div>
+</section>

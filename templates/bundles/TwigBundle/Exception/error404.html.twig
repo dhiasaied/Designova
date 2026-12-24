@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+{% block title %}Page not found · Designova{% endblock %}
+{% block body_class %}lost{% endblock %}
+{% block body %}
+    <main class="lost__box">
+        {{ include('partials/_logo.html.twig') }}
+        <h1>There is nothing on this page.</h1>
+        <p>The link may be old, or the design may have been deleted by its owner.</p>
+        <p><a class="button button--white" href="{{ path('studio') }}">Start a new design</a></p>
+    </main>
+{% endblock %}
