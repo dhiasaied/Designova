@@ -17,7 +17,7 @@ Designova is a Symfony application with two connected parts:
 
 Both parts share one drawing engine. The artwork on a 3D mug, the thumbnail in the template panel and the exported PNG all come from the same document and the same code.
 
-The visual direction is inspired by the Canva home page: its vertical colour gradient, rows of playful objects, pill navigation and bright card grid. The code, 3D models, templates, copy and brand are original, and Designova is not affiliated with Canva.
+The visual direction combines a vertical colour gradient, rows of playful objects, pill navigation and a bright card grid. The code, 3D models, templates, copy and brand are original, and Designova is not affiliated with Canva.
 
 ## Project Objectives
 
